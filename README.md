@@ -3,7 +3,7 @@ Forest canopy structure assessment using airborne LiDAR, Vegetation Watch and QG
 # LiDAR-Based Forest Canopy Cover Assessment
 
 ### Eberswalde, Brandenburg, Germany
-
+![LiDAR-Based Forest Canopy Cover Assessment](Eberswalde_LiDAR_Canopy_Assessment.png)
 
 ## Project Overview
 
